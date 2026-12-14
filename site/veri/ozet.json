@@ -1,9 +1,9 @@
 {
- "guncelleme": "2026-12-13T19:24Z",
+ "guncelleme": "2026-12-14T21:26Z",
  "toplam": {
-  "son_km2": 85.85,
+  "son_km2": 87.09,
   "dolu_km2": 94.3,
-  "yuzde": 91.0
+  "yuzde": 92.4
  },
  "barajlar": [
   {
@@ -13,16 +13,19 @@
    "not": null,
    "dolu_km2": 19.421,
    "son": {
-    "tarih": "2026-11-21",
-    "km2": 18.011,
-    "yuzde": 92.7
+    "tarih": "2026-12-14",
+    "km2": 19.188,
+    "yuzde": 98.8
    },
-   "gecen_yil": null,
+   "gecen_yil": {
+    "km2": 11.641,
+    "yuzde": 59.9
+   },
    "once": {
-    "tarih": "2026-04-06",
-    "km2": 19.146
+    "tarih": "2025-12-17",
+    "km2": 11.56
    },
-   "olcum_sayisi": 314,
+   "olcum_sayisi": 315,
    "supheli_sayisi": 11,
    "ilk_tarih": "2017-02-02",
    "iski": {
@@ -64,19 +67,19 @@
    "not": "Elmalı-1 ve Elmalı-2 gölleri birlikte.",
    "dolu_km2": 0.776,
    "son": {
-    "tarih": "2026-10-22",
-    "km2": 0.686,
-    "yuzde": 88.5
+    "tarih": "2026-12-14",
+    "km2": 0.754,
+    "yuzde": 97.2
    },
    "gecen_yil": {
-    "km2": 0.485,
-    "yuzde": 62.5
+    "km2": 0.42,
+    "yuzde": 54.2
    },
    "once": {
     "tarih": "2026-04-01",
     "km2": 0.823
    },
-   "olcum_sayisi": 323,
+   "olcum_sayisi": 324,
    "supheli_sayisi": 35,
    "ilk_tarih": "2017-03-01",
    "iski": {
