@@ -1,9 +1,9 @@
 {
- "guncelleme": "2026-12-17T11:11Z",
+ "guncelleme": "2026-12-18T10:44Z",
  "toplam": {
-  "son_km2": 87.09,
+  "son_km2": 88.54,
   "dolu_km2": 94.3,
-  "yuzde": 92.4
+  "yuzde": 93.9
  },
  "barajlar": [
   {
@@ -13,9 +13,9 @@
    "not": null,
    "dolu_km2": 19.421,
    "son": {
-    "tarih": "2026-12-14",
-    "km2": 19.188,
-    "yuzde": 98.8
+    "tarih": "2026-12-17",
+    "km2": 18.983,
+    "yuzde": 97.7
    },
    "gecen_yil": {
     "km2": 11.641,
@@ -25,7 +25,7 @@
     "tarih": "2025-12-17",
     "km2": 11.56
    },
-   "olcum_sayisi": 315,
+   "olcum_sayisi": 316,
    "supheli_sayisi": 11,
    "ilk_tarih": "2017-02-02",
    "iski": {
@@ -67,9 +67,9 @@
    "not": "Elmalı-1 ve Elmalı-2 gölleri birlikte.",
    "dolu_km2": 0.776,
    "son": {
-    "tarih": "2026-12-14",
-    "km2": 0.754,
-    "yuzde": 97.2
+    "tarih": "2026-12-17",
+    "km2": 0.743,
+    "yuzde": 95.7
    },
    "gecen_yil": {
     "km2": 0.42,
@@ -79,7 +79,7 @@
     "tarih": "2026-04-01",
     "km2": 0.823
    },
-   "olcum_sayisi": 324,
+   "olcum_sayisi": 325,
    "supheli_sayisi": 35,
    "ilk_tarih": "2017-03-01",
    "iski": {
@@ -92,21 +92,21 @@
    "ad": "Terkos",
    "yaka": "Avrupa",
    "not": "Durusu (Terkos) Gölü.",
-   "dolu_km2": 33.339,
+   "dolu_km2": 33.338,
    "son": {
-    "tarih": "2026-11-27",
-    "km2": 31.469,
-    "yuzde": 94.4
+    "tarih": "2026-12-17",
+    "km2": 32.333,
+    "yuzde": 97.0
    },
    "gecen_yil": {
-    "km2": 24.82,
-    "yuzde": 74.4
+    "km2": 24.478,
+    "yuzde": 73.4
    },
    "once": {
-    "tarih": "2026-04-08",
-    "km2": 31.77
+    "tarih": "2025-12-29",
+    "km2": 24.358
    },
-   "olcum_sayisi": 177,
+   "olcum_sayisi": 178,
    "supheli_sayisi": 3,
    "ilk_tarih": "2017-01-03",
    "iski": {
@@ -121,19 +121,19 @@
    "not": null,
    "dolu_km2": 2.982,
    "son": {
-    "tarih": "2026-10-22",
-    "km2": 2.922,
-    "yuzde": 98.0
+    "tarih": "2026-12-17",
+    "km2": 2.901,
+    "yuzde": 97.3
    },
    "gecen_yil": {
-    "km2": 1.389,
-    "yuzde": 46.6
+    "km2": 1.402,
+    "yuzde": 47.0
    },
    "once": {
-    "tarih": "2025-12-06",
-    "km2": 1.297
+    "tarih": "2026-10-22",
+    "km2": 2.922
    },
-   "olcum_sayisi": 269,
+   "olcum_sayisi": 270,
    "supheli_sayisi": 19,
    "ilk_tarih": "2017-07-24",
    "iski": {
@@ -148,19 +148,19 @@
    "not": null,
    "dolu_km2": 20.816,
    "son": {
-    "tarih": "2026-11-22",
-    "km2": 20.606,
-    "yuzde": 99.0
+    "tarih": "2026-12-17",
+    "km2": 20.757,
+    "yuzde": 99.7
    },
    "gecen_yil": {
-    "km2": 19.959,
-    "yuzde": 95.9
+    "km2": 19.22,
+    "yuzde": 92.3
    },
    "once": {
-    "tarih": "2026-04-26",
-    "km2": 20.695
+    "tarih": "2025-12-29",
+    "km2": 18.995
    },
-   "olcum_sayisi": 388,
+   "olcum_sayisi": 389,
    "supheli_sayisi": 9,
    "ilk_tarih": "2017-01-03",
    "iski": {
@@ -175,19 +175,19 @@
    "not": null,
    "dolu_km2": 6.02,
    "son": {
-    "tarih": "2026-11-22",
-    "km2": 5.202,
-    "yuzde": 86.4
+    "tarih": "2026-12-17",
+    "km2": 5.87,
+    "yuzde": 97.5
    },
    "gecen_yil": {
-    "km2": 4.03,
-    "yuzde": 66.9
+    "km2": 3.535,
+    "yuzde": 58.7
    },
    "once": {
-    "tarih": "2026-04-05",
-    "km2": 5.255
+    "tarih": "2026-01-06",
+    "km2": 3.346
    },
-   "olcum_sayisi": 347,
+   "olcum_sayisi": 348,
    "supheli_sayisi": 6,
    "ilk_tarih": "2017-02-02",
    "iski": {
