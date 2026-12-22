@@ -1,9 +1,9 @@
 {
- "guncelleme": "2026-12-21T12:13Z",
+ "guncelleme": "2026-12-22T11:58Z",
  "toplam": {
-  "son_km2": 88.54,
+  "son_km2": 88.42,
   "dolu_km2": 94.3,
-  "yuzde": 93.9
+  "yuzde": 93.8
  },
  "barajlar": [
   {
@@ -121,9 +121,9 @@
    "not": null,
    "dolu_km2": 2.982,
    "son": {
-    "tarih": "2026-12-17",
-    "km2": 2.901,
-    "yuzde": 97.3
+    "tarih": "2026-12-21",
+    "km2": 2.785,
+    "yuzde": 93.4
    },
    "gecen_yil": {
     "km2": 1.402,
@@ -133,7 +133,7 @@
     "tarih": "2026-10-22",
     "km2": 2.922
    },
-   "olcum_sayisi": 270,
+   "olcum_sayisi": 271,
    "supheli_sayisi": 19,
    "ilk_tarih": "2017-07-24",
    "iski": {
