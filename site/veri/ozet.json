@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-29T12:57Z",
+ "guncelleme": "2026-12-30T12:09Z",
  "toplam": {
   "son_km2": 88.42,
   "dolu_km2": 94.3,
@@ -148,19 +148,19 @@
    "not": null,
    "dolu_km2": 20.816,
    "son": {
-    "tarih": "2026-12-17",
-    "km2": 20.757,
-    "yuzde": 99.7
+    "tarih": "2026-12-29",
+    "km2": 20.725,
+    "yuzde": 99.6
    },
    "gecen_yil": {
-    "km2": 19.22,
+    "km2": 19.222,
     "yuzde": 92.3
    },
    "once": {
     "tarih": "2025-12-29",
     "km2": 18.995
    },
-   "olcum_sayisi": 389,
+   "olcum_sayisi": 390,
    "supheli_sayisi": 9,
    "ilk_tarih": "2017-01-03",
    "iski": {
@@ -175,9 +175,9 @@
    "not": null,
    "dolu_km2": 6.02,
    "son": {
-    "tarih": "2026-12-17",
-    "km2": 5.87,
-    "yuzde": 97.5
+    "tarih": "2026-12-29",
+    "km2": 5.897,
+    "yuzde": 98.0
    },
    "gecen_yil": {
     "km2": 3.535,
@@ -187,7 +187,7 @@
     "tarih": "2026-01-06",
     "km2": 3.346
    },
-   "olcum_sayisi": 348,
+   "olcum_sayisi": 349,
    "supheli_sayisi": 6,
    "ilk_tarih": "2017-02-02",
    "iski": {
