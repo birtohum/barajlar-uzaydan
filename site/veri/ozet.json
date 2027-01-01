@@ -1,9 +1,9 @@
 {
- "guncelleme": "2026-12-31T12:38Z",
+ "guncelleme": "2027-01-01T13:05Z",
  "toplam": {
-  "son_km2": 88.42,
+  "son_km2": 87.52,
   "dolu_km2": 94.3,
-  "yuzde": 93.8
+  "yuzde": 92.8
  },
  "barajlar": [
   {
@@ -11,21 +11,21 @@
    "ad": "Ömerli",
    "yaka": "Anadolu",
    "not": null,
-   "dolu_km2": 19.421,
+   "dolu_km2": 19.42,
    "son": {
-    "tarih": "2026-12-17",
-    "km2": 18.983,
-    "yuzde": 97.7
+    "tarih": "2026-12-31",
+    "km2": 18.17,
+    "yuzde": 93.6
    },
    "gecen_yil": {
     "km2": 11.641,
     "yuzde": 59.9
    },
    "once": {
-    "tarih": "2025-12-17",
-    "km2": 11.56
+    "tarih": "2026-10-10",
+    "km2": 15.847
    },
-   "olcum_sayisi": 316,
+   "olcum_sayisi": 317,
    "supheli_sayisi": 11,
    "ilk_tarih": "2017-02-02",
    "iski": {
@@ -40,19 +40,19 @@
    "not": null,
    "dolu_km2": 5.165,
    "son": {
-    "tarih": "2026-11-21",
-    "km2": 4.831,
-    "yuzde": 93.5
+    "tarih": "2026-12-31",
+    "km2": 4.824,
+    "yuzde": 93.4
    },
    "gecen_yil": {
-    "km2": 3.064,
-    "yuzde": 59.3
+    "km2": 2.92,
+    "yuzde": 56.5
    },
    "once": {
     "tarih": "2026-04-25",
     "km2": 4.893
    },
-   "olcum_sayisi": 147,
+   "olcum_sayisi": 148,
    "supheli_sayisi": 12,
    "ilk_tarih": "2017-03-01",
    "iski": {
@@ -67,19 +67,19 @@
    "not": "Elmalı-1 ve Elmalı-2 gölleri birlikte.",
    "dolu_km2": 0.776,
    "son": {
-    "tarih": "2026-12-17",
-    "km2": 0.743,
-    "yuzde": 95.7
+    "tarih": "2026-12-31",
+    "km2": 0.656,
+    "yuzde": 84.6
    },
    "gecen_yil": {
-    "km2": 0.42,
-    "yuzde": 54.2
+    "km2": 0.422,
+    "yuzde": 54.4
    },
    "once": {
     "tarih": "2026-04-01",
     "km2": 0.823
    },
-   "olcum_sayisi": 325,
+   "olcum_sayisi": 326,
    "supheli_sayisi": 35,
    "ilk_tarih": "2017-03-01",
    "iski": {
@@ -148,8 +148,8 @@
    "not": null,
    "dolu_km2": 20.816,
    "son": {
-    "tarih": "2026-12-29",
-    "km2": 20.725,
+    "tarih": "2026-12-31",
+    "km2": 20.738,
     "yuzde": 99.6
    },
    "gecen_yil": {
@@ -157,10 +157,10 @@
     "yuzde": 92.3
    },
    "once": {
-    "tarih": "2025-12-29",
-    "km2": 18.995
+    "tarih": "2026-01-01",
+    "km2": 19.124
    },
-   "olcum_sayisi": 390,
+   "olcum_sayisi": 391,
    "supheli_sayisi": 9,
    "ilk_tarih": "2017-01-03",
    "iski": {
